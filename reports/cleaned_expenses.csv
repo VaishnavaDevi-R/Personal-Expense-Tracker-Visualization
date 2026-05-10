@@ -1,0 +1,52 @@
+Date,Category,Amount,Payment_Method,Description
+2026-01-01,Groceries,1450,UPI,D-Mart grocery shopping
+2026-01-02,Food,320,Card,Dominos pizza order
+2026-01-03,Transport,250,Cash,Metro travel
+2026-01-04,Entertainment,799,UPI,Netflix subscription
+2026-01-05,Bills,2850,Net Banking,Electricity bill payment
+2026-01-06,Shopping,2199,Card,Amazon electronics purchase
+2026-01-07,Food,180,UPI,Coffee shop expense
+2026-01-08,Transport,950,UPI,Fuel refill
+2026-01-09,Groceries,1750,Card,Reliance Fresh shopping
+2026-01-10,Entertainment,450,UPI,Movie tickets
+2026-01-11,Bills,999,Net Banking,Broadband recharge
+2026-01-12,Shopping,3499,Card,Myntra clothing purchase
+2026-01-13,Food,280,Cash,Restaurant lunch
+2026-01-14,Transport,420,UPI,Ola cab ride
+2026-01-15,Groceries,1320,UPI,Fruits and vegetables
+2026-01-16,Food,560,Card,Burger King dinner
+2026-01-17,Bills,699,UPI,Mobile recharge
+2026-01-18,Shopping,1850,Card,Ajio fashion shopping
+2026-01-19,Entertainment,1200,UPI,Concert ticket booking
+2026-01-20,Transport,760,Cash,Petrol expense
+2026-01-21,Groceries,2100,UPI,Big Bazaar monthly shopping
+2026-01-22,Food,390,Card,Cafe coffee and snacks
+2026-01-23,Bills,2400,Net Banking,Water and maintenance bill
+2026-01-24,Shopping,4999,Card,Smartphone accessories
+2026-01-25,Entertainment,299,UPI,Spotify premium subscription
+2026-01-26,Transport,300,Cash,Bus pass recharge
+2026-01-27,Groceries,1680,Card,Supermarket essentials
+2026-01-28,Food,750,UPI,Family dinner
+2026-01-29,Bills,1500,Net Banking,Gas bill payment
+2026-01-30,Shopping,2750,Card,Footwear purchase
+2026-01-31,Entertainment,850,UPI,Theme park entry
+2026-02-01,Groceries,1600,UPI,D-Mart shopping
+2026-02-02,Food,420,Card,KFC order
+2026-02-03,Transport,500,Cash,Train travel
+2026-02-04,Entertainment,999,UPI,Amazon Prime subscription
+2026-02-05,Bills,3200,Net Banking,Electricity bill
+2026-02-06,Shopping,4500,Card,Laptop accessories
+2026-02-07,Food,250,UPI,Tea and snacks
+2026-02-08,Transport,1100,UPI,Fuel refill
+2026-02-09,Groceries,1900,Card,Reliance grocery shopping
+2026-02-10,Entertainment,600,UPI,Cinema tickets
+2026-02-11,Bills,899,Net Banking,WiFi recharge
+2026-02-12,Shopping,5200,Card,Online shopping
+2026-02-13,Food,350,Cash,Restaurant dinner
+2026-02-14,Transport,450,UPI,Uber ride
+2026-02-15,Groceries,1400,UPI,Vegetables and fruits
+2026-02-16,Food,700,Card,Weekend dinner
+2026-02-17,Bills,750,UPI,DTH recharge
+2026-02-18,Shopping,2300,Card,Watch purchase
+2026-02-19,Entertainment,1500,UPI,Music concert booking
+2026-02-20,Transport,850,Cash,Fuel station expense

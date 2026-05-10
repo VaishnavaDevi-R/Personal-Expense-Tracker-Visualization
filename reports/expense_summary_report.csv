@@ -1,0 +1,9 @@
+Metric,Value
+Total Spending,70271
+Average Daily Spending,1377.86
+Highest Spending Category,Shopping
+Highest Expense,5200
+Lowest Expense,180
+Category-wise Spending,"{'Shopping': 27297, 'Bills': 13297, 'Groceries': 13200, 'Entertainment': 6697, 'Transport': 5580, 'Food': 4200}"
+Monthly Spending,"{'February': 29468, 'January': 40803}"
+Payment Method Analysis,"{'Card': 35017, 'Cash': 3290, 'Net Banking': 11848, 'UPI': 20116}"
